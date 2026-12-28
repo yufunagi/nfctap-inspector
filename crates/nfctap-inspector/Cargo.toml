@@ -1,0 +1,11 @@
+[package]
+name = "nfctap-inspector"
+description = "Cross-platform Pure Rust desktop NFC card inspector and nfctap showcase powered by GPUI."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nfctap-cards = { path = "../nfctap-cards" }
+gpui-kit.workspace = true

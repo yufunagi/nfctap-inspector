@@ -1,0 +1,23 @@
+{
+  "name": "Example University Student ID",
+  "description": "Sample declarative profile for FeliCa university student ID cards. Place custom .json files in profiles/ next to the executable.",
+  "system_code": "0x8277",
+  "fields": [
+    {
+      "label": "Student ID",
+      "service_code": "0x100B",
+      "block": 0,
+      "offset": 0,
+      "length": 10,
+      "encoding": "ascii"
+    },
+    {
+      "label": "Full Name",
+      "service_code": "0x100B",
+      "block": 1,
+      "offset": 0,
+      "length": 16,
+      "encoding": "shift_jis"
+    }
+  ]
+}

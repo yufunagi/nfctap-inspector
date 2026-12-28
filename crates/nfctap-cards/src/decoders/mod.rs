@@ -1,0 +1,10 @@
+pub mod asia_transit;
+pub mod calypso;
+pub mod custom_profile;
+pub mod desfire;
+pub mod emv;
+pub mod generic_id;
+pub mod hk_octopus;
+pub mod jp_emoney;
+pub mod jp_transit;
+pub mod ndef;

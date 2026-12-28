@@ -1,0 +1,14 @@
+[package]
+name = "nfctap-cards"
+description = "Cross-platform contactless card decoders, NDEF codec, protocol tracer, and nfctap/nfcpy codegen for nfctap Inspector."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nfctap.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+encoding_rs.workspace = true
