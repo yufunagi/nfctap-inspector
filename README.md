@@ -7,8 +7,11 @@ English | [日本語](./README.ja.md)
 
 Local desktop NFC card inspector built on [`nfctap`](https://github.com/yufunagi/nfctap). Tap a card on a PC/SC reader to inspect decoded fields, block/file register maps, per-command traces, and matching Rust (`nfctap`) and Python (`nfcpy` / `pyscard`) snippets.
 
-<!-- Add assets/inspector-raw.png (demo card screenshot) before publishing to GitHub -->
-<!-- ![Register map and generated Rust/Python code panel](assets/inspector-raw.png) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/inspector-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/inspector-en-light.png">
+  <img alt="nfctap Inspector showing parsed transit history alongside nfctap (Rust) and nfcpy (Python) snippets" src="assets/inspector-en-light.png">
+</picture>
 
 ## Quick Start
 

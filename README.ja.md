@@ -7,8 +7,7 @@
 
 [`nfctap`](https://github.com/yufunagi/nfctap) をベースにしたローカル動作のデスクトップ NFC カード確認ツール。PC/SC リーダーにカードをかざすと、解析結果、ブロック/ファイル単位のレジスタマップ、コマンド単位の通信トレース、対応する Rust (`nfctap`) / Python (`nfcpy`・`pyscard`) コードを確認できます。
 
-<!-- 公開前にデモカード画面のスクリーンショットを assets/inspector-raw.png に配置 -->
-<!-- ![レジスタマップと Rust / Python コードパネル](assets/inspector-raw.png) -->
+![nfctap Inspector の解析結果画面と Rust / Python 比較コードパネル](assets/inspector-ja-light.png)
 
 ## 最短の動かし方
 
